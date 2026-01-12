@@ -1,0 +1,15 @@
+@'
+# Sensitive / env
+config.php
+.env
+
+# Node / vendor
+node_modules/
+vendor/
+
+# Editor / OS
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+'@ > .gitignore
